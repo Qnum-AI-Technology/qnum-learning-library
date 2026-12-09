@@ -1,0 +1,30 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (for future code samples)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Node (for future code samples)
+node_modules/
+
+# Course bundles and archives.
+# Full course files must not be committed without approved redistribution rights.
+# See CONTENT_POLICY.md, section 5.
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
