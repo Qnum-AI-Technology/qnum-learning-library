@@ -10,7 +10,7 @@
 | Format | Interactive course with quizzes |
 | Modules | 7 |
 | Level | Advanced (provisional) |
-| Prerequisites | Draws on the four previous courses in the series. The listing also references an MCP protocol course, which is not currently listed in the Qnum store. |
+| Prerequisites | Draws on the four previous courses in the series. The listing also references an MCP protocol course; see [Model Context Protocol (MCP)](../../model-context-protocol/README.md). |
 | Access | [View course on Gumroad](https://qnum.gumroad.com/l/dsmynk) |
 
 ## Overview

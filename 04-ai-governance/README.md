@@ -6,20 +6,17 @@ Resources on responsible AI, AI risk management, safety practices, and regulatio
 
 ## Courses
 
-> **Placeholder:** No courses have been added to this category yet.
+1 course. Levels marked *(provisional)* are pending editorial review.
+
+| Course | Modules | Level | Source |
+| --- | --- | --- | --- |
+| [AI Governance](ai-governance/README.md) | 25 | Beginner (provisional) | Qnum Learning Resource |
 
 ## Related resources in other categories
 
 - [Claude Code Hooks, Verification & Safety](../05-automation-ai-agents/claude-code-series/04-claude-code-hooks-verification-and-safety/README.md) covers verification, permission controls and sandboxing for AI-assisted development.
+- [Evals & LLM Testing](../01-ai-machine-learning/evals-and-llm-testing/README.md) covers systematic evaluation and monitoring of LLM applications.
 - [n8n for Vibe Coders](../05-automation-ai-agents/n8n-for-vibe-coders/README.md) includes a module on self-hosted AI and data privacy.
-
-## Planned topics
-
-> **Placeholder:** These are topic areas open for future resources. They are not existing courses.
-
-- Responsible AI principles
-- AI risk assessment
-- AI regulation and compliance
 
 ## External references
 

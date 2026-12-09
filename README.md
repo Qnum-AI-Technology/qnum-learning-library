@@ -30,14 +30,15 @@ The library is intentionally limited to technical disciplines. Its scope and edi
 
 | # | Category | Focus | Courses |
 | --- | --- | --- | --- |
-| 1 | [AI & Machine Learning](01-ai-machine-learning/README.md) | Machine learning, LLM applications, retrieval-augmented generation | 1 |
-| 2 | [Software Engineering](02-software-engineering/README.md) | Backend architecture, databases, version control, engineering practice | 2 |
-| 3 | [Python & Programming](03-python-programming/README.md) | Python language and frameworks, programming fundamentals | 1 |
-| 4 | [AI Governance](04-ai-governance/README.md) | Responsible AI, risk management, safety and compliance | 0 |
-| 5 | [Automation & AI Agents](05-automation-ai-agents/README.md) | Workflow automation, AI agents, agentic coding tools | 7 |
+| 1 | [AI & Machine Learning](01-ai-machine-learning/README.md) | ML foundations, deep learning, generative models, reinforcement learning, LLM engineering, MLOps | 26 |
+| 2 | [Software Engineering](02-software-engineering/README.md) | Frontend, backend and APIs, databases, DevOps and cloud, security, testing | 26 |
+| 3 | [Python & Programming](03-python-programming/README.md) | Python and its data ecosystem, JavaScript and TypeScript, shell and tooling | 11 |
+| 4 | [AI Governance](04-ai-governance/README.md) | Responsible AI, risk management, safety and compliance | 1 |
+| 5 | [Automation & AI Agents](05-automation-ai-agents/README.md) | Workflow automation, AI agents, MCP, agentic coding tools | 13 |
 | 6 | [Technical Guides](06-technical-guides/README.md) | Practical how-to guides, setup walkthroughs, reference material | 0 |
+| | **Total** | | **77** |
 
-The complete inventory, with module counts and links, is in the [Course Catalog](CATALOG.md).
+The complete inventory, with module counts, levels and links, is in the [Course Catalog](CATALOG.md).
 
 ## Learning paths
 
