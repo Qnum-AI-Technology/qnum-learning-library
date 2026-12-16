@@ -61,7 +61,7 @@ Resources on frontend and backend engineering, APIs, databases and data engineer
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [Git & GitHub for Vibe Coders](git-and-github-for-vibe-coders/README.md) | 7 | Intermediate (provisional) | Qnum Learning Resource |
+| [Git & GitHub Masterclass](git-and-github-masterclass/README.md) | 25 | Intermediate (provisional) | Qnum Learning Resource |
 | [Playwright](playwright/README.md) | 20 | Intermediate (provisional) | Qnum Learning Resource |
 
 ## Related resources in other categories

@@ -50,7 +50,7 @@ The complete inventory, with module counts, levels and links, is in the [Course 
 4. [Claude Code Hooks, Verification & Safety](05-automation-ai-agents/claude-code-series/04-claude-code-hooks-verification-and-safety/README.md)
 5. [Claude Code MCP Integration & Professional Workflows](05-automation-ai-agents/claude-code-series/05-claude-code-mcp-integration-and-professional-workflows/README.md)
 
-The first course assumes familiarity with Git and GitHub. [Git & GitHub for Vibe Coders](02-software-engineering/git-and-github-for-vibe-coders/README.md) covers that background.
+The first course assumes familiarity with Git and GitHub. [The Git & GitHub Masterclass](02-software-engineering/git-and-github-masterclass/README.md) covers that background.
 
 ## How the library is organized
 

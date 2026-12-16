@@ -12,10 +12,10 @@ Resources on workflow automation platforms, AI agents, agentic coding tools, and
 
 | Course | Modules | Level | Source |
 | --- | --- | --- | --- |
-| [n8n for Vibe Coders](n8n-for-vibe-coders/README.md) | 15 | Beginner (provisional) | Qnum Learning Resource |
 | [Zapier for Vibe Coders](zapier-for-vibe-coders/README.md) | 15 | Beginner (provisional) | Qnum Learning Resource |
 | [Make.com for Vibe Coders](make-for-vibe-coders/README.md) | 14 | Beginner (provisional) | Qnum Learning Resource |
 | [Python Automation for Vibe Coders](python-automation-for-vibe-coders/README.md) | 16 | Beginner (provisional) | Qnum Learning Resource |
+| [Production n8n Mastery](production-n8n-mastery/README.md) | 26 | Intermediate (provisional) | Qnum Learning Resource |
 
 ### AI agents
 
@@ -40,7 +40,7 @@ A five-course sequence. See the [series overview](claude-code-series/README.md) 
 
 ## Related resources in other categories
 
-- [RAG for Vibe Coders](../01-ai-machine-learning/rag-for-vibe-coders/README.md) covers agentic and adaptive RAG.
+- [Production RAG Mastery](../01-ai-machine-learning/production-rag-mastery/README.md) covers agentic and adaptive RAG.
 - [Token & Agent Optimization](../01-ai-machine-learning/token-and-agent-optimization/README.md) covers cost optimization for agent systems.
 - [Claude API](../01-ai-machine-learning/claude-api/README.md) covers building assistants directly on the Claude API.
 

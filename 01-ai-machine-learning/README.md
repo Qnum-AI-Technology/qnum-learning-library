@@ -54,7 +54,7 @@ Resources on machine learning, deep learning, generative models, reinforcement l
 | [Embeddings & Vector Search](embeddings-and-vector-search/README.md) | 20 | Intermediate (provisional) | Qnum Learning Resource |
 | [Evals & LLM Testing](evals-and-llm-testing/README.md) | 20 | Intermediate (provisional) | Qnum Learning Resource |
 | [Token & Agent Optimization](token-and-agent-optimization/README.md) | 14 | Intermediate (provisional) | Qnum Learning Resource |
-| [RAG for Vibe Coders](rag-for-vibe-coders/README.md) | 15 | Advanced (provisional) | Qnum Learning Resource |
+| [Production RAG Mastery](production-rag-mastery/README.md) | 26 | Advanced (provisional) | Qnum Learning Resource |
 | [LLM Fine-Tuning & Alignment](llm-fine-tuning-and-alignment/README.md) | 28 | Advanced (provisional) | Qnum Learning Resource |
 | [Audio AI & Voice Agents](audio-ai-and-voice-agents/README.md) | 12 | Advanced (provisional) | Qnum Learning Resource |
 

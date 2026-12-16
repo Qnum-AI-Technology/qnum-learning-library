@@ -18,7 +18,7 @@ A five-course Qnum learning sequence on agentic software development with Claude
 
 ## Background
 
-- [Git & GitHub for Vibe Coders](../../02-software-engineering/git-and-github-for-vibe-coders/README.md) covers the version control background that course 1 assumes.
+- [The Git & GitHub Masterclass](../../02-software-engineering/git-and-github-masterclass/README.md) covers the version control background that course 1 assumes.
 - [Model Context Protocol (MCP)](../model-context-protocol/README.md) covers the protocol that course 5 builds on.
 - [Linux & Terminal](../../02-software-engineering/linux-and-terminal/README.md) covers the terminal familiarity that course 1 assumes.
 

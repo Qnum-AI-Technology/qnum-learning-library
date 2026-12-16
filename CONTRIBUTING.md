@@ -63,7 +63,7 @@ Use concise, imperative commit messages, for example:
 
 ```text
 Add FastAPI Masterclass entry to Python & Programming
-Fix Gumroad link for RAG for Vibe Coders
+Fix Gumroad link for Production RAG Mastery
 ```
 
 ## Review

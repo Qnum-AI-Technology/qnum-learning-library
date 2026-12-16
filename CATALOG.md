@@ -66,7 +66,7 @@ Category pages and course pages are derived from this inventory. When a course i
 | [Embeddings & Vector Search](01-ai-machine-learning/embeddings-and-vector-search/README.md) | 20 | Intermediate (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/bffwxw) |
 | [Evals & LLM Testing](01-ai-machine-learning/evals-and-llm-testing/README.md) | 20 | Intermediate (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/mnvnck) |
 | [Token & Agent Optimization](01-ai-machine-learning/token-and-agent-optimization/README.md) | 14 | Intermediate (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/bzwtnn) |
-| [RAG for Vibe Coders](01-ai-machine-learning/rag-for-vibe-coders/README.md) | 15 | Advanced (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/cjayjs) |
+| [Production RAG Mastery](01-ai-machine-learning/production-rag-mastery/README.md) | 26 | Advanced (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/cjayjs) |
 | [LLM Fine-Tuning & Alignment](01-ai-machine-learning/llm-fine-tuning-and-alignment/README.md) | 28 | Advanced (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/qlwmfs) |
 | [Audio AI & Voice Agents](01-ai-machine-learning/audio-ai-and-voice-agents/README.md) | 12 | Advanced (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/okfexu) |
 
@@ -131,7 +131,7 @@ Category pages and course pages are derived from this inventory. When a course i
 
 | Course | Modules | Level | Source | Gumroad |
 | --- | --- | --- | --- | --- |
-| [Git & GitHub for Vibe Coders](02-software-engineering/git-and-github-for-vibe-coders/README.md) | 7 | Intermediate (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/aidqgts) |
+| [Git & GitHub Masterclass](02-software-engineering/git-and-github-masterclass/README.md) | 25 | Intermediate (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/aidqgts) |
 | [Playwright](02-software-engineering/playwright/README.md) | 20 | Intermediate (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/trjlj) |
 
 ## Python & Programming
@@ -174,10 +174,10 @@ Category pages and course pages are derived from this inventory. When a course i
 
 | Course | Modules | Level | Source | Gumroad |
 | --- | --- | --- | --- | --- |
-| [n8n for Vibe Coders](05-automation-ai-agents/n8n-for-vibe-coders/README.md) | 15 | Beginner (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/lrnnwo) |
 | [Zapier for Vibe Coders](05-automation-ai-agents/zapier-for-vibe-coders/README.md) | 15 | Beginner (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/ramyv) |
 | [Make.com for Vibe Coders](05-automation-ai-agents/make-for-vibe-coders/README.md) | 14 | Beginner (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/plgvf) |
 | [Python Automation for Vibe Coders](05-automation-ai-agents/python-automation-for-vibe-coders/README.md) | 16 | Beginner (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/lluha) |
+| [Production n8n Mastery](05-automation-ai-agents/production-n8n-mastery/README.md) | 26 | Intermediate (provisional) | Qnum Learning Resource | [Link](https://qnum.gumroad.com/l/lrnnwo) |
 
 ### AI agents
 
